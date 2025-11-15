@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wanderia — Inspírate y Viaja</title>
+  <meta name="description" content="Descubre destinos increíbles alrededor del mundo. Wanderia — Tu guía de viajes." />
+
+  <style>
+    :root{
+      --accent: #ffb703; /* amarillo cálido */
+      --accent2: #fb8500; /* naranja */
+      --bg: #023047;
+      --card: #032b3d;
+      --text: #f1fafc;
+      --muted: #a8c3d1;
+      --radius: 14px;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:var(--text);line-height:1.6}
+    .container{max-width:1200px;margin:0 auto;padding:26px}
+
+    /* Header */
+    header{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:900;font-size:22px;color:#033}
+    nav a{text-decoration:none;color:var(--muted);margin-left:20px;font-weight:600}
+    nav a:hover{color:var(--accent)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:50px 0;align-items:center}
+    .hero h1{font-size:46px;font-weight:800;margin-bottom:16px}
+    .hero p{color:var(--muted);font-size:18px}
+    .hero-img{width:100%;border-radius:var(--radius);box-shadow:0 8px 30px rgba(0,0,0,0.4)}
+
+    /* Destinos */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:26px}
+    .card{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:0 4px 18px rgba(0,0,0,0.4)}
+    .card img{width:100%;border-radius:var(--radius)}
+    .card h3{margin:12px 0 6px;font-size:22px}
+    .card p{color:var(--muted);font-size:15px}
+
+    /* Footer */
+    footer{margin-top:40px;padding:20px 0;color:var(--muted);text-align:center;border-top:1px solid rgba(255,255,255,0.08)}
+
+    @media(max-width:780px){
+      .hero{grid-template-columns:1fr;}
+      .hero h1{font-size:34px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="brand">
+        <div class="logo">W</div>
+        <h2>Wanderia</h2>
+      </div>
+      <nav>
+        <a href="#destinos">Destinos</a>
+        <a href="#sobre">Sobre Nosotros</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Inspírate. Descubre. Viaja.</h1>
+        <p>
+          Bienvenido a <strong>Wanderia</strong>, tu nueva guía de viajes diseñada para explorar
+          los mejores lugares del mundo. Desde playas paradisíacas hasta ciudades vibrantes,
+          aquí encontrarás inspiración real para tu próxima aventura.
+        </p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80" class="hero-img" />
+    </section>
+
+    <section id="destinos">
+      <h2 style="margin-bottom:12px;font-size:32px">Destinos Recomendados</h2>
+      <div class="grid">
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" />
+          <h3>Bali, Indonesia</h3>
+          <p>Templos únicos, playas hermosas y una cultura llena de espiritualidad.</p>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=800&q=80" />
+          <h3>París, Francia</h3>
+          <p>La ciudad del amor, con museos, gastronomía y arquitectura icónica.</p>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=800&q=80" />
+          <h3>Tokio, Japón</h3>
+          <p>Una mezcla perfecta entre tradición ancestral y tecnología futurista.</p>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=800&q=80" />
+          <h3>Riviera Maya, México</h3>
+          <p>Playas de agua turquesa, cenotes y ruinas mayas fascinantes.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="sobre" style="margin-top:40px">
+      <h2 style="margin-bottom:12px;font-size:32px">Sobre Wanderia</h2>
+      <div class="card">
+        <p>
+          Wanderia es una marca original creada para que tú puedas apropiarte de ella libremente.
+          Puedes modificar nombre, logo, colores e información como desees. Este proyecto está
+          pensado para que seas el dueño absoluto de tu sitio web de viajes.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      © Wanderia — 2025. Puedes usar y modificar este sitio libremente.
+    </footer>
+
+  </div>
+</body>
+</html>
